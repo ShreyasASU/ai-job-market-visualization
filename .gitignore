@@ -1,0 +1,19 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python/local server cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment/secrets
+.env
+.env.*
+
+# Logs/temp
+*.log
+.tmp/
+tmp/
